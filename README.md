@@ -16,6 +16,8 @@
 
 ## 快速开始
 
+如果只想先试跑 `character-bible` 角色设定与文本策划流程，暂不安装 9 个本地技能目录，可以直接[在线试跑角色设定与分镜文本方案](https://socialistic.ai/zh/skill/guagua-animation-skills-d12071?utm_source=github&utm_medium=readme&utm_campaign=20261204-character-design-tools&utm_content=hyperlink)（无需本地 Codex 环境，可先审阅方案再决定是否配置媒体工具）。
+
 1. 克隆仓库或从 GitHub 的 **Code → Download ZIP** 下载。
 2. 将下表中的 9 个文件夹安装到 Codex 技能目录，已有同名技能先比较备份，具体见[安装指南](docs/INSTALL.md)。
 3. 打开新的 Codex 聊天，先运行不产生媒体费用的文字试用：

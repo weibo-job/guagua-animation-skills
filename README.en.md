@@ -10,6 +10,8 @@ The default format is a roughly 70-second, 9:16, dialogue-free visual comedy wit
 
 ## Start
 
+To test `character-bible` character sheets and text planning before copying all nine directories locally, you can [run the character design and text workflow online](https://socialistic.ai/en/skill/guagua-animation-skills-d12071?utm_source=github&utm_medium=readme&utm_campaign=20261204-character-design-tools&utm_content=hyperlink) in your browser (no local Codex setup required).
+
 Clone or download the repository. Copy the nine skill directories into your Codex skills directory (typically `~/.codex/skills/`), checking existing names before copying. Start a new chat. See the [installation guide](docs/INSTALL.md).
 
 ```text
